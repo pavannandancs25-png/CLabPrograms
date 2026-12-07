@@ -18,7 +18,7 @@ void delete(int queue[], int *front,int *rear,int *count) {
         return;
     }
 
-    printf("Removed Element %d from the stack\n",queue[(*front)]);
+    printf("Removed Element %d from the queue\n",queue[(*front)]);
     (*front) = (*front + 1) % MAX;
     (*count)--;
 }
